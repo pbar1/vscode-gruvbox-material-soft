@@ -1,5 +1,9 @@
 {
   "name": "gruvbox-material-soft",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pbar1/vscode-gruvbox-material-soft.git"
+  },
   "displayName": "Gruvbox Material Soft",
   "description": "Gruvbox Material Soft themes",
   "version": "0.0.1",
